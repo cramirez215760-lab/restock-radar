@@ -1,0 +1,10 @@
+# Core dependencies
+httpx>=0.25.0
+python-dotenv>=1.0.0
+discord-webhook>=1.3.0
+
+# Optional: Google Sheets integration
+# Uncomment if using velocity tracking with Google Sheets
+# google-api-python-client>=2.100.0
+# google-auth-httplib2>=0.1.1
+# google-auth-oauthlib>=1.1.0

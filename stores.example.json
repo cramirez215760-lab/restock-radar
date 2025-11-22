@@ -1,0 +1,29 @@
+[
+  {
+    "store_id": "1234",
+    "store_name": "Example Walmart Supercenter",
+    "retailer": "walmart",
+    "zip": "12345",
+    "address": "123 Example St",
+    "city": "Your City",
+    "state": "ST"
+  },
+  {
+    "store_id": "5678",
+    "store_name": "Example Target Store",
+    "retailer": "target",
+    "zip": "12345",
+    "address": "456 Example Ave",
+    "city": "Your City",
+    "state": "ST"
+  },
+  {
+    "store_id": "9012",
+    "store_name": "Example Best Buy",
+    "retailer": "bestbuy",
+    "zip": "12345",
+    "address": "789 Example Blvd",
+    "city": "Your City",
+    "state": "ST"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "item_id": "12345678",
+    "product_name": "Example Product - Target",
+    "tags": ["example", "pokemon", "etb"],
+    "priority": 10,
+    "retailer": "target",
+    "notes": "Highest priority - newest release"
+  },
+  {
+    "item_id": "87654321",
+    "product_name": "Example Product - Target Alt",
+    "tags": ["example", "pokemon", "booster"],
+    "priority": 8,
+    "retailer": "target",
+    "notes": "Medium priority"
+  },
+  {
+    "item_id": "555555555",
+    "product_name": "Example Product - Walmart",
+    "tags": ["example", "pokemon"],
+    "priority": 5,
+    "retailer": "walmart",
+    "notes": "Lower priority - background monitoring"
+  },
+  {
+    "item_id": "6543210",
+    "product_name": "Example Product - Best Buy",
+    "tags": ["example", "electronics"],
+    "priority": 7,
+    "retailer": "bestbuy",
+    "notes": "Best Buy electronics monitoring"
+  }
+]
